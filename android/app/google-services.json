@@ -1,0 +1,91 @@
+{
+  "project_info": {
+    "project_number": "305289483444",
+    "firebase_url": "https://x-clone-899d0-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "x-clone-899d0",
+    "storage_bucket": "x-clone-899d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:305289483444:android:42f44e67846e1cfab433e1",
+        "android_client_info": {
+          "package_name": "com.flutterflow.sniffsocial"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "305289483444-0m21mk52rm0gsmft9i62h47257sfoqmb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPj4LD9mZ3lePGVjLI6HL9gRp3LZDsUgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "305289483444-0m21mk52rm0gsmft9i62h47257sfoqmb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "305289483444-0a61u3jr6rlqfn45sisonarrbe0m5q1c.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.flutterflow.sniffsocial"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:305289483444:android:7de45f3a75776946b433e1",
+        "android_client_info": {
+          "package_name": "com.mycompany.threadstwitter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "305289483444-t48n4jrsomvbmt9v9i0srnb62tjtd0vb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.threadstwitter",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "305289483444-0m21mk52rm0gsmft9i62h47257sfoqmb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPj4LD9mZ3lePGVjLI6HL9gRp3LZDsUgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "305289483444-0m21mk52rm0gsmft9i62h47257sfoqmb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "305289483444-0a61u3jr6rlqfn45sisonarrbe0m5q1c.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.flutterflow.sniffsocial"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
